@@ -1,4 +1,3 @@
-
 :root {
   --max: 1380px;
   --radius: 18px;
@@ -794,6 +793,10 @@ body[data-mode="light"] .content-block {
   -webkit-backdrop-filter: blur(12px);
   border: 1px solid rgba(0, 0, 0, 0.08);
 }
+
+
+
+
 
 /* =========================================
    BETTER PILL COLORS FOR LIGHT + DARK MODE
